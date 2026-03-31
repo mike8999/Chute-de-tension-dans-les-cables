@@ -1,2 +1,4 @@
 # Chute-de-tension-dans-les-cables
 Interactive voltage drop calculator for DC (1–100 V), single-phase 230 V and three-phase 400 V circuits. Parameters: copper/aluminium cable, cross-section, length, current, power factor, temperature. Real-time results, circuit diagram, NF C 15-100 compliance gauge and detailed theory page. Pure HTML/CSS/JS — no dependencies.
+
+Calculateur interactif de chute de tension — Application HTML/CSS/JS responsive (smartphone, tablette, PC) pour le calcul de la chute de tension dans un câble en courant continu (DC, 1–100 V), monophasé 230 V et triphasé 400 V. Paramètres : matériau (cuivre / aluminium), section (1–10 mm²), longueur (1–100 m), intensité, facteur de puissance cos(φ) et température du conducteur. Résultats en temps réel avec schéma du circuit animé, jauge de conformité NF C 15-100 et page d'apports théoriques détaillée (DC · Monophasé · Triphasé). Aucune dépendance externe.
